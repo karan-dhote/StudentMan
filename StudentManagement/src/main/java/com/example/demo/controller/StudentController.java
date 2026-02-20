@@ -17,7 +17,7 @@ public class StudentController {
 	@Autowired
 	StudentService ss;
 	
-	@PostMapping("addStudent") 
+	@PostMapping("addStudent1") 
 	String addStudent(@RequestBody Student s)
 	{
 		ss.saveStudent(s);
